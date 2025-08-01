@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!--to make the website responsive,adjusting layout based on device width-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--2. set the description-->
+    <meta name="description" content="Discover 10 delicious chicken baking receipes for 2018">
+    <!--telp search engines to index the page and follow the links-->
+    <meta name="robots" content="index,follow">
+    <!--prevent duplicate content or URL issues by defining the URL-->
+    <link rel="canonical" href="https://example.com/recepies/chicken-bake">
+    <!--OPEN GRAP TAG: enhance apperance when shared on social media-->
+    <meta property="og.title" content="10 ways to bake chicken in 2018">
+    <meta property="og:description" content="Learn Unique way to bake chicken">
+    <!--location --OPTIONAL-->
+    <meta name="geo.region" content="IN-KL">
+    <meta name="geo.placename" content="Trivandrum">
+    <!--styles Link-->
+    <link rel="stylesheet" herf="style.css"><!--External CSS file for styling-->
+    <title>10 ways to Bake Chicken in 2018</title>
+</head>
+<body>
+    <header>
+        <h1>TOP 10 chicken baking recepies</h1><!--main heading(h1) helps SEO-->
+    </header>
+    <section>
+        <h2>1. Herb Roasted Chicken</h2><!--subheading h2 helps the content hierarrchy-->
+        <img src="images/chicken.webp" alt="Herb Roasted chicken in oven tray">
+        <!--image with optimized webp format and descriptive alt foe SEO-->
+        <p>This classic recipe uses rosemarry, thyme and garlic for a fragant and flavorful meal.</p>
+        <a href="recipes.html">check out our chicken recipes</a>
+        <!--Internal link with meaningful anchor text-->
+    </section>
+    <!--Responsive image demo-->
+    <picture>
+        <source srcset="images/chicken-mobile.jpg" media="(max-width:600px)">
+        <source srcset="images/chicken-desktop.jpg" media="(max-width:601px)">
+        <img src="images/chicken-desktop.jpg" alt="Responsive images of chicken">
+    </picture>
+    <!--uses different images sizes for mobile and desktop, improving loading time-->
+    <!--LAZY LOADING VIDEO-->
+    <video controls preload="none" poster="images/video-thumbnail.jpeg">
+        <source src="videos/chicken-recipe.mp4" type="video/mp4">
+        <source src="videos/chicken-recipe.ogg" type="video/ogg">
+        your browser does not support the video tag
+    </video>
+    <!--footer with links-->
+    <footer>
+        <p>2025 chicken recipes. All rights reseved.</p>
+        <a href="privacy-policy.html">Privacy Policy</a>
+    </footer>
+</body>
+</html>
